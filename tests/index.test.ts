@@ -12,7 +12,7 @@ describe("tests for sayHello function", () => {
     [12, "a number"],
     [true, "a boolean"],
     [null, "null"],
-    [{name: "goat"}, "an object"],
+    [{ name: "goat" }, "an object"],
     [["x", "y"], "an array"],
   ])("throws an error if %s (%s) is passed", (input: unknown, _description: string) => {
     expect(() => sayHello(input as string)).toThrow(ERROR_MESSAGES.stringError);
